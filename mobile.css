@@ -1,0 +1,41 @@
+/* Navbar dàn theo chiều dọc */
+.nav-list {
+  display: block;
+  padding: 10px 0;
+}
+
+.nav-list .item {
+  display: block;
+  border: none !important;
+  padding: 10px 15px;
+}
+
+/* Phần thông tin cá nhân */
+.target-box,
+.info-box {
+  padding: 35px 25px;
+}
+
+/* Chứng chỉ: bỏ border phải, thêm border dưới cho tất cả chứng chỉ */
+.cert-border-right {
+  border-right: none !important;
+}
+
+.cert-item {
+  border-bottom: 1px solid #d6c08d;
+  margin-bottom: 15px;
+}
+
+.cert-last-mobile {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+/* Footer icon co giãn theo % màn hình */
+.footer-container {
+  gap: 20px;
+}
+
+.footer-item i {
+  font-size: 6vw;
+}

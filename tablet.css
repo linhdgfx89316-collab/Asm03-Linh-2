@@ -1,0 +1,33 @@
+/* Ẩn phần tên ở giữa Navbar */
+.nav-brand {
+  display: none !important;
+}
+
+.nav-list .item {
+  padding: 18px 22px;
+}
+
+/* Thu hẹp khoảng cách lề phần Thông tin cá nhân */
+.target-box {
+  padding: 40px 30px;
+}
+
+.info-box {
+  padding: 40px 30px;
+}
+
+/* Chứng chỉ: ảnh trên, nội dung dưới để không tràn màn hình */
+.cert-info {
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cert-info img {
+  width: 100%;
+}
+
+/* Dự án: căn chỉnh lại thanh thông tin năm/vai trò */
+.prj-search {
+  flex-wrap: wrap;
+  gap: 8px;
+}
